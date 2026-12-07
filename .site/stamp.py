@@ -123,7 +123,7 @@ def header(p, current="", **_):
             <a class="menu-card span-3 start-10" href="/dinnerpilot/">
               <div class="panel"><img class="frame__img" src="{p}assets/dp/budget.webp" alt="DinnerPilot showing a week on track at $224 of a $250 budget" loading="lazy"></div>
               <span class="t-card">DinnerPilot</span>
-              <span class="t-small muted">In TestFlight for iPhone now</span>
+              <span class="t-small muted">Free on the App Store for iPhone</span>
             </a>
           </div>
         </div>

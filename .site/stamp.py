@@ -26,6 +26,7 @@ PAGES = [
     "dinnerpilot/terms/index.html",
     "dinnerpilot/data-deletion/index.html",
     "dinnerpilot/account/index.html",
+    "dinnerpilot/meal-plans/100-dollar-week-family-of-4/index.html",
     "soccar/index.html",
     "soccar/privacy/index.html",
     "soccar/terms/index.html",

@@ -108,6 +108,7 @@ def header(p, current="", **_):
               <a href="/dinnerpilot/">Meal plans<span>A family&rsquo;s week inside its budget</span></a>
               <a href="/dinnerpilot/#features">Grocery list<span>Every item, an estimated total</span></a>
               <a href="/dinnerpilot/#pantry">Pantry Chef<span>Dinner from your fridge</span></a>
+              <a href="/dinnerpilot/recipes/">Recipes<span>Every recipe, ready to print</span></a>
             </div>
             <div class="menu-col span-3">
               <p class="t-label">DinnerPilot help</p>
@@ -148,7 +149,7 @@ def footer_links(p, **_):
           <a class="nav__logo" href="/">{MARK_C}Clubhouse Apps</a>
           <p class="footer__lede">iPhone apps for families. Websites for local business.</p>
         </div>
-        <div class="span-2 start-5 footer__col"><h3>Apps</h3><ul><li><a href="/dinnerpilot/">DinnerPilot</a></li><li><a href="/dinnerpilot/#pantry">Pantry Chef</a></li><li><a href="/dinnerpilot/account/">Account help</a></li><li><a href="/soccar/">SoccAR</a></li></ul></div>
+        <div class="span-2 start-5 footer__col"><h3>Apps</h3><ul><li><a href="/dinnerpilot/">DinnerPilot</a></li><li><a href="/dinnerpilot/#pantry">Pantry Chef</a></li><li><a href="/dinnerpilot/recipes/">Recipes</a></li><li><a href="/dinnerpilot/account/">Account help</a></li><li><a href="/soccar/">SoccAR</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Studio</h3><ul><li><a href="/studio/">Websites</a></li><li><a href="/studio/#pricing">Pricing</a></li><li><a href="/studio/#contact">Get a quote</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="/#about">About</a></li><li><a href="/#contact">Contact</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="/dinnerpilot/privacy/">Privacy policy</a></li><li><a href="/dinnerpilot/terms/">Terms of service</a></li><li><a href="/dinnerpilot/data-deletion/">Delete your data</a></li></ul></div>
@@ -191,3 +192,5 @@ def stamp(path):
 if __name__ == "__main__":
     for page in PAGES:
         stamp(ROOT / page)
+    # The recipe library (dinnerpilot/recipes/) is made by .site/recipes.py, which stamps its own pages.
+    # Re-run that script after changing the blocks above so its 2,500+ pages pick up the change.

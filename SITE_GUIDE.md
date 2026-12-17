@@ -21,6 +21,7 @@ no package manager. Every file you see is exactly what gets served to the browse
 |-----|------|-------|
 | `/` | Clubhouse Apps home | Apps, Studio, About, contact |
 | `/dinnerpilot/` | DinnerPilot product page | Launch sign-up form (Formspree `maeezoew`) |
+| `/dinnerpilot/recipes/` | Recipe library | Every app recipe with the app's filters, a print list and print/PDF styling. Built by `python3 .site/recipes.py` from `.site/data/recipes_export.json` (an export of the Supabase `recipes` table); one page per recipe at `/dinnerpilot/recipes/<slug>/`, and the script refreshes their sitemap entries. Re-run it after a new export or after changing the shared blocks in `.site/stamp.py` |
 | `/dinnerpilot/privacy/` | Privacy policy | Text page |
 | `/dinnerpilot/terms/` | Terms of service | Text page |
 | `/dinnerpilot/data-deletion/` | Data deletion policy | Text page; Apple requires it |

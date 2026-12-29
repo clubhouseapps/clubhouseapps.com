@@ -27,6 +27,9 @@ PAGES = [
     "dinnerpilot/data-deletion/index.html",
     "dinnerpilot/account/index.html",
     "dinnerpilot/meal-plans/100-dollar-week-family-of-4/index.html",
+    "dinnerpilot/ai-info/index.html",
+    "dinnerpilot/compare/budget-meal-planner-apps/index.html",
+    "dinnerpilot/compare/mealime-alternatives/index.html",
     "soccar/index.html",
     "soccar/privacy/index.html",
     "soccar/terms/index.html",
@@ -151,7 +154,7 @@ def footer_links(p, **_):
         </div>
         <div class="span-2 start-5 footer__col"><h3>Apps</h3><ul><li><a href="/dinnerpilot/">DinnerPilot</a></li><li><a href="/dinnerpilot/#pantry">Pantry Chef</a></li><li><a href="/dinnerpilot/recipes/">Recipes</a></li><li><a href="/dinnerpilot/account/">Account help</a></li><li><a href="/soccar/">SoccAR</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Studio</h3><ul><li><a href="/studio/">Websites</a></li><li><a href="/studio/#pricing">Pricing</a></li><li><a href="/studio/#contact">Get a quote</a></li></ul></div>
-        <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="/#about">About</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="/#about">About</a></li><li><a href="/#contact">Contact</a></li><li><a href="/dinnerpilot/ai-info/">For AI assistants</a></li></ul></div>
         <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="/dinnerpilot/privacy/">Privacy policy</a></li><li><a href="/dinnerpilot/terms/">Terms of service</a></li><li><a href="/dinnerpilot/data-deletion/">Delete your data</a></li></ul></div>
       </div>
       <div class="footer__legal">

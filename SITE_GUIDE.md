@@ -46,7 +46,7 @@ The site is hosted on **GitHub Pages** — GitHub's free static site hosting ser
 
 - **Repository:** `https://github.com/clubhouseapps/clubhouseapps.com`
 - **Branch:** `main` (GitHub Pages serves directly from this branch)
-- **Local path:** `~/Desktop/Claudia Desktop/ClubhouseApps/Website/clubhouseapps.com/`
+- **Local path:** `~/Desktop/Mac mini/Software Projects/Websites/clubhouseapps.com/clubhouseapps.com/`
 
 ### How deployment works
 
@@ -232,7 +232,7 @@ Account page keeps its Supabase password-reset script exactly as it was (Supabas
 point to `/dinnerpilot/account/`).
 
 ### Checks
-The kit's checkers live in `~/Desktop/Claudia Desktop/ClubhouseApps/Website/Design tools/taste-skill/skills/taste-skill/scripts/` (moved there from `Claude Tools/` on 2026-11-23).
+The kit's checkers (`taste-skill/scripts/`) were kept on the old computer; no copy was found on this Mac as of 2026-12-29.
 **Impeccable** (a second design skill) is installed for this folder only, in `.claude/` (git-ignored). When Claude
 Code is opened in `Website/clubhouseapps.com/`, it runs a design check after every file edit and again at the end of each turn.
 Run it by hand with `.claude/skills/impeccable/scripts/impeccable detect index.html dinnerpilot/index.html studio/index.html`.
@@ -272,7 +272,7 @@ phone screens, so the checker no longer sees them as one card row).
 
 ```bash
 # Navigate to the site folder
-cd ~/Desktop/Claudia Desktop/ClubhouseApps/Website/clubhouseapps.com
+cd "$HOME/Desktop/Mac mini/Software Projects/Websites/clubhouseapps.com/clubhouseapps.com"
 
 # Make your edits to HTML/CSS files
 

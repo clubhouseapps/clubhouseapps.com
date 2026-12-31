@@ -27,6 +27,7 @@ no package manager. Every file you see is exactly what gets served to the browse
 | `/dinnerpilot/data-deletion/` | Data deletion policy | Text page; Apple requires it |
 | `/dinnerpilot/account/` | Account help | Where DinnerPilot account emails lead (password reset, email confirmed); `noindex` |
 | `/studio/` | Studio: websites for local businesses | Quote form (Formspree `mlgvvbay`) |
+| `/stream-deck/privacy/` | Privacy policy for Dave's private AdMob earnings button | Text page, `noindex`, not linked anywhere and not in the sitemap. Google's sign-in for the button needs this address to stay up |
 | `/samples/` | Internal sample library | `noindex, nofollow`; **never link it from a public page** |
 
 ### Navigation (identical on every page)

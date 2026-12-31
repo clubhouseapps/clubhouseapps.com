@@ -34,6 +34,7 @@ PAGES = [
     "soccar/privacy/index.html",
     "soccar/terms/index.html",
     "soccar/data-deletion/index.html",
+    "stream-deck/privacy/index.html",
     "studio/index.html",
     "samples/index.html",
 ]

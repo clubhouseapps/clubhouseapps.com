@@ -226,6 +226,13 @@ point them at its listing. SoccAR's Supabase Auth Site URL must be `https://club
 email templates must link to `/soccar/confirm/?token_hash=...&type=...`. `.well-known/apple-app-site-association` lists
 `BRTYK7K3JS.com.clubhouseapps.soccar` for `/soccar/confirm/*`.
 
+### `/letterlinksgolf/`
+Letter Links Golf's section (added January 2027), made by `.site/letterlinks_pages.py`, then stamped. The text pages
+come from DinnerPilot's privacy page; `confirm/`, `account/` and `join/` come from SoccAR's and call Letter Links'
+Supabase project (`rliexrtilnrilpkmcaws`) with its publishable key only. Nothing links here and it is not in the
+sitemap until the app launches. Supabase's Site URL must be `https://clubhouseapps.com/letterlinksgolf/account/` and
+its email templates must link to `/letterlinksgolf/confirm/?token_hash=...&type=...`.
+
 ### Text pages: privacy, terms, data-deletion, account
 Same header and footer; a side list of the four DinnerPilot help pages; the wording itself is unchanged
 from the legal versions (Nov 2026). **Don't rewrite Privacy or Terms content without being asked.** The

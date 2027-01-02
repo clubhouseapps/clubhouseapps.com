@@ -23,6 +23,7 @@ MAIL = '<a href="mailto:support@clubhouseapps.com">support@clubhouseapps.com</a>
 UPDATED = "January 2, 2027"
 SIDE_ITEMS = [
     (f"/{BASE}/", f"About {APP}"),
+    (f"/{BASE}/support/", "Support"),
     (f"/{BASE}/privacy/", "Privacy policy"),
     (f"/{BASE}/terms/", "Terms of service"),
     (f"/{BASE}/data-deletion/", "Delete your data"),
@@ -86,23 +87,81 @@ landing = f'''  <p class="t-lead">Turn your daily word puzzle into a round of go
 
   <h2>Help</h2>
   <ul>
+    <li><a href="/{BASE}/support/">Support</a>: how to reach us, and answers to common questions</li>
     <li><a href="/{BASE}/account/">Account help</a>: password resets and email links</li>
     <li><a href="/{BASE}/data-deletion/">Delete your data</a></li>
     <li><a href="/{BASE}/privacy/">Privacy policy</a> and <a href="/{BASE}/terms/">Terms of service</a></li>
   </ul>
   <p>{APP} is an independent scorekeeping game. It does not include a word puzzle, and it is not affiliated with or endorsed by the publisher of any word puzzle.</p>'''
 
+support = f'''  <p class="t-lead">Questions, problems or ideas? We'd like to hear from you.</p>
+
+  <div class="box">
+    <h3>Contact us</h3>
+    <p>Email: {MAIL}</p>
+    <p>In the app: open the <strong>Me</strong> tab, tap the gear for <strong>Settings</strong>, then <strong>Contact support</strong>.</p>
+    <p>If something isn't working, tell us what you were doing, your iPhone or iPad model, and the app version shown at the bottom of Settings. Never send us your password.</p>
+  </div>
+
+  <h2>Scores</h2>
+  <h3>How do I post a score?</h3>
+  <p>Finish your daily word puzzle, tap <strong>Share</strong> and pick <strong>Letter Links</strong>. You can also copy the result and tap <strong>Paste result</strong> on the Today tab, or pick your number of guesses by hand.</p>
+  <h3>I don't see Letter Links when I tap Share</h3>
+  <p>Swipe to the end of the row of apps, tap <strong>More</strong>, and add Letter Links to your favorites.</p>
+  <h3>It says my result isn't recognized</h3>
+  <p>Copy the whole result, including the puzzle number, the guess count and the colored squares. Sharing and pasting work for today's puzzle only.</p>
+  <h3>I entered the wrong score</h3>
+  <p>Tap <strong>Edit</strong> on the Today tab. You can change today's score until midnight.</p>
+  <h3>How does scoring work?</h3>
+  <p>Every puzzle is a par 4 and every guess is a stroke. The lowest total wins.</p>
+  <ul>
+    <li>1 guess: hole in one (3 under par)</li>
+    <li>2 guesses: eagle (2 under)</li>
+    <li>3 guesses: birdie (1 under)</li>
+    <li>4 guesses: par (even)</li>
+    <li>5 guesses: bogey (1 over)</li>
+    <li>6 guesses: double bogey (2 over)</li>
+    <li>Not solved, or a missed day: 3 over</li>
+  </ul>
+
+  <h2>Groups and friends</h2>
+  <h3>How do I join a group?</h3>
+  <p>Ask for the group's six-character code. Go to <strong>Groups</strong>, tap <strong>Join with a code</strong> and type it in. You will see the group before you join.</p>
+  <h3>How do I invite people?</h3>
+  <p>Open your group, tap <strong>Invite</strong>, and share the link or the code. Anyone with the code can join, so share it only with people you want to play with.</p>
+
+  <h2>Signing in</h2>
+  <h3>I can't get into my account</h3>
+  <p>Sign in the same way you did the first time: Apple, Google or email. If you use email, tap <strong>Forgot password?</strong> for a reset link. If an email hasn't arrived, check your spam folder. There is more on our <a href="/{BASE}/account/">account help page</a>.</p>
+
+  <h2>Reminders</h2>
+  <h3>My daily reminder doesn't show up</h3>
+  <p>In the app's Settings, check that <strong>Daily reminder</strong> is on. Then open your device's Settings and check that notifications are allowed for Letter Links.</p>
+
+  <h2>Safety</h2>
+  <h3>How do I report or block someone?</h3>
+  <p>Touch and hold their message, or open their profile and tap the menu at the top right. Then pick <strong>Report</strong> or <strong>Block</strong>. They aren't told. If something is urgent, email us too.</p>
+
+  <h2>Your data</h2>
+  <h3>How do I delete my account?</h3>
+  <p>Go to the <strong>Me</strong> tab, open <strong>Settings</strong> and tap <strong>Delete account</strong>. Our <a href="/{BASE}/data-deletion/">data deletion page</a> says what is removed and what stays. Our <a href="/{BASE}/privacy/">privacy policy</a> says what the app collects.</p>
+
+  <p>{APP} keeps score. It does not include a word puzzle, and it is not affiliated with or endorsed by the publisher of any word puzzle.</p>'''
+
 privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app for iPhone and iPad and the ClubhouseApps.com website. This Privacy Policy explains what {APP} collects, how we use it, who can see it, and your rights.</p>
   <p>By using {APP}, you agree to the practices described in this policy. If you do not agree, please do not use the app.</p>
 
   <h2>1. Information We Collect</h2>
   <p><strong>Account information:</strong> When you create an account, we collect your email address and your name, if you give it or choose to share it when signing in with Apple or Google. If you sign up with an email address and password, our authentication provider stores your password in hashed form; we never see it.</p>
+  <p>When you sign in with Apple, or when we don't receive a name, your display name can start as the part of your email address before the @ sign. You can change it when you set up your profile, or later in Settings.</p>
   <p><strong>Profile:</strong> Your display name, username, avatar (an emoji or your initials and a color), time zone, and your choices about who can see your stats, handicap and streak.</p>
   <p><strong>Scores:</strong> The results you post: the puzzle date and number, how many guesses you used, and the colored tile pattern. We never receive the words you guessed.</p>
   <p><strong>Groups and play:</strong> The groups you create or join, rounds, matches, friends and friend requests, and any players you block.</p>
-  <p><strong>Chat:</strong> Messages, reactions, stickers, gifts, score cards and photos you send, and when you sent them. Photos are resized on your device before they are uploaded.</p>
-  <p><strong>Reports:</strong> If you report a player, message, score or group, we store the report and the reason.</p>
+  <p><strong>Chat:</strong> Messages, reactions, stickers, gifts, score cards and photos you send, and when you sent them. Large photos are made smaller on your device before they are uploaded. We also store when you last opened each chat and whether you muted it.</p>
+  <p><strong>Reports:</strong> If you report a player, message, score or group, we store the report, the reason and any details you add.</p>
+  <p><strong>Technical information:</strong> When the app connects to our servers, our database provider records your IP address, the app version, basic device and software details, and the time. This keeps you signed in and helps us keep the service secure.</p>
   <p><strong>Sharing from another app:</strong> When you pick Letter Links from the share menu, it reads only the result you shared. If it can't be posted right away, the result waits on your device until the app can post it.</p>
+  <p><strong>Clipboard:</strong> The app reads your clipboard only when you tap <strong>Paste result</strong>, <strong>Paste again</strong> or <strong>Paste code</strong>. It looks for a puzzle result or a group code and does not keep anything else you copied.</p>
   <p><strong>Information kept on your device:</strong> Your sign-in, settings and reminder times. Reminders are scheduled on your device.</p>
   <p><strong>What we don't collect:</strong> {APP} has no advertising and no third-party analytics or crash-reporting tools. We do not collect your location or read your contacts.</p>
 
@@ -112,6 +171,7 @@ privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app 
     <li>To keep your scorecard and stats, and to run leaderboards, rounds and matches</li>
     <li>To deliver chat messages to the people in the chat</li>
     <li>To review reports and enforce our Terms</li>
+    <li>To keep the service secure and fix problems</li>
     <li>To send service emails, such as confirming your email address and resetting your password</li>
     <li>To respond to you when you contact us for support</li>
   </ul>
@@ -122,8 +182,9 @@ privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app 
     <li><strong>Supabase</strong>: cloud database, photo storage, authentication and server functions. Stores the information described above. Hosted in the United States.</li>
     <li><strong>Resend</strong>: sends account emails (email confirmation and password reset).</li>
     <li><strong>Apple and Google sign-in</strong>: optional ways to sign in, governed by Apple's and Google's privacy policies.</li>
-    <li><strong>Cloudflare and GitHub Pages</strong>: serve this website.</li>
+    <li><strong>Cloudflare, GitHub Pages and Google Fonts</strong>: serve this website and its typefaces.</li>
   </ul>
+  <p>We only use providers that protect your information to the same or an equal standard as this policy and Apple's App Store rules require.</p>
   <p>We do not sell your personal data, and we do not use it for advertising.</p>
 
   <h2>4. Who Can See Your Information</h2>
@@ -131,11 +192,15 @@ privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app 
     <li><strong>Any signed-in player</strong> can see your display name, username and avatar.</li>
     <li><strong>Friends and people in your groups</strong> can see your scores. They can see your scorecard and stats too. You can choose in Settings to show your stats to all players, and to hide your handicap or streak.</li>
     <li><strong>People in a chat</strong> can see everything sent in that chat.</li>
+    <li><strong>Public groups:</strong> if a group is set to public, any signed-in player can find it, see who is in it, and join without a code. Once they join, they can see the members' scores and the group chat. Groups are private unless an admin makes them public.</li>
+    <li><strong>Reports:</strong> we can see every report. If you report something in a group's chat, that group's admins may see the report too.</li>
   </ul>
-  <p>Your email address is not shown to other players. Anyone with your group's code can join it, so share the code only with people you want to play with.</p>
+  <p>Your full email address is not shown to other players. Anyone with a private group's code can join it, so share the code only with people you want to play with.</p>
 
   <h2>5. Data Retention and Deletion</h2>
-  <p>We keep your information for as long as your account is active. You can delete your account at any time in the app. Messages and photos you sent stay in their chats without your name. For details, see our <a href="/{BASE}/data-deletion/">Data Deletion page</a>.</p>
+  <p>We keep your information for as long as your account is active. You can delete your account at any time in the app: go to the <strong>Me</strong> tab, open <strong>Settings</strong> and tap <strong>Delete account</strong>. Your profile, scores and memberships are removed right away. Messages and photos you sent stay in their chats without your name. For details, see our <a href="/{BASE}/data-deletion/">Data Deletion page</a>.</p>
+  <p>When you unsend a message, its text is erased. When you unsend a photo, it disappears from the chat, but the stored file is not erased automatically. Email {MAIL} and we will delete it. Our database provider keeps technical logs for a limited time.</p>
+  <p><strong>Changing your mind:</strong> You can turn off reminders in Settings, turn off notifications in your device's settings, and change who sees your stats in Settings at any time. If you signed in with Apple or Google, you can also disconnect {APP} in your Apple or Google account settings. Deleting your {APP} account does not do that for you.</p>
 
   <h2>6. Children's Privacy (COPPA)</h2>
   <p>{APP} is not intended for children under 13, and we do not knowingly collect information from them. If you believe a child under 13 has given us information, contact us and we will delete it.</p>
@@ -147,7 +212,7 @@ privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app 
   <p>If you are a California resident, you have the right to know what personal information we collect, the right to request deletion, and the right to opt out of the sale of your personal information. <strong>We do not sell your personal information.</strong> To exercise your rights, contact us at {MAIL}.</p>
 
   <h2>9. Cookies and Tracking (Website)</h2>
-  <p>The {APP} pages on ClubhouseApps.com use no advertising cookies or third-party tracking scripts. Cloudflare may set cookies for security and performance. The email confirmation and account pages contact Supabase only when you tap a button on them.</p>
+  <p>The {APP} pages on ClubhouseApps.com use no advertising cookies or third-party tracking scripts. Cloudflare may set cookies for security and performance. Most pages load their typefaces from Google Fonts, so Google receives your IP address when you open them. The email confirmation and account pages contact Supabase only when you tap a button on them.</p>
 
   <h2>10. Security</h2>
   <p>We use encrypted connections (TLS), database rules that limit what each player can reach, and token-based authentication. No method of transmission over the internet is 100% secure, but we take reasonable precautions to protect your data.</p>
@@ -228,7 +293,8 @@ deletion = f'''  <p>You can delete your {APP} account, and the personal data tha
   </ul>
 
   <h2>What Stays</h2>
-  <p>Messages and photos you sent stay in their chats without your name, and groups you started stay with the people still in them. To remove a message, touch and hold it in the app and unsend it before you delete your account, or email us and we will remove it.</p>
+  <p>Messages and photos you sent stay in their chats without your name, and groups you started stay with the people still in them. To remove a message, touch and hold it in the app and unsend it before you delete your account, or email us and we will remove it. Unsending a photo takes it out of the chat, but the stored file stays until you ask us to delete it, so email us to have a photo erased.</p>
+  <p>If you signed in with Apple or Google, {APP} can stay in your Apple or Google account's list of connected apps. You can remove it there.</p>
   <p>Deletion from within the app happens immediately. Requests by email are processed within <strong>30 days</strong>.</p>
 
   <h2>How to Delete Your Account</h2>
@@ -252,6 +318,9 @@ deletion = f'''  <p>You can delete your {APP} account, and the personal data tha
 page(f"{BASE}/", f"{APP}: word puzzles into golf: Clubhouse Apps",
      "Turn your daily word puzzle into a round of golf and play against your friends and family.",
      "Turn word puzzles into golf", None, landing)
+page(f"{BASE}/support/", f"{APP} support: Clubhouse Apps",
+     f"How to contact {APP} support, and answers about scores, groups, sign-in and your data.",
+     "Support", UPDATED, support)
 page(f"{BASE}/privacy/", f"{APP} privacy policy: Clubhouse Apps",
      f"What {APP} collects, how it is used, and your rights over your data.", "Privacy policy", UPDATED, privacy)
 page(f"{BASE}/terms/", f"{APP} terms of service: Clubhouse Apps",

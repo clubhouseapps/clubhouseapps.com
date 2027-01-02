@@ -35,6 +35,7 @@ PAGES = [
     "soccar/terms/index.html",
     "soccar/data-deletion/index.html",
     "letterlinksgolf/index.html",
+    "letterlinksgolf/support/index.html",
     "letterlinksgolf/privacy/index.html",
     "letterlinksgolf/terms/index.html",
     "letterlinksgolf/data-deletion/index.html",

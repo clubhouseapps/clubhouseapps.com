@@ -198,9 +198,9 @@ privacy = f'''  <p>Clubhouse Apps ("we," "our," or "us") operates the {APP} app 
   <p>Your full email address is not shown to other players. Anyone with a private group's code can join it, so share the code only with people you want to play with.</p>
 
   <h2>5. Data Retention and Deletion</h2>
-  <p>We keep your information for as long as your account is active. You can delete your account at any time in the app: go to the <strong>Me</strong> tab, open <strong>Settings</strong> and tap <strong>Delete account</strong>. Your profile, scores and memberships are removed right away. Messages and photos you sent stay in their chats without your name. For details, see our <a href="/{BASE}/data-deletion/">Data Deletion page</a>.</p>
-  <p>When you unsend a message, its text is erased. When you unsend a photo, it disappears from the chat, but the stored file is not erased automatically. Email {MAIL} and we will delete it. Our database provider keeps technical logs for a limited time.</p>
-  <p><strong>Changing your mind:</strong> You can turn off reminders in Settings, turn off notifications in your device's settings, and change who sees your stats in Settings at any time. If you signed in with Apple or Google, you can also disconnect {APP} in your Apple or Google account settings. Deleting your {APP} account does not do that for you.</p>
+  <p>We keep your information for as long as your account is active. You can delete your account at any time in the app: go to the <strong>Me</strong> tab, open <strong>Settings</strong> and tap <strong>Delete account</strong>. Your profile, scores, memberships, and every message and photo you sent are removed right away, for everyone. For details, see our <a href="/{BASE}/data-deletion/">Data Deletion page</a>.</p>
+  <p>When you unsend a message, its text is erased. When you unsend a photo, it disappears from the chat, but the stored file is not erased until you delete your account. To have it erased sooner, email {MAIL}. Our database provider keeps technical logs for a limited time.</p>
+  <p><strong>Changing your mind:</strong> You can turn off reminders in Settings, turn off notifications in your device's settings, and change who sees your stats in Settings at any time. You can also disconnect {APP} in your Apple or Google account settings. If you signed in with Apple, the app asks Apple to disconnect it when you delete your account, and tells you how to do it yourself if that does not go through. It does not do this for Google.</p>
 
   <h2>6. Children's Privacy (COPPA)</h2>
   <p>{APP} is not intended for children under 13, and we do not knowingly collect information from them. If you believe a child under 13 has given us information, contact us and we will delete it.</p>
@@ -288,13 +288,14 @@ deletion = f'''  <p>You can delete your {APP} account, and the personal data tha
   <ul>
     <li>Your account, sign-in details and profile (email address, name, username and avatar)</li>
     <li>Every score you posted, and your stats</li>
+    <li>Every message and photo you sent, in every chat and for everyone in it, including photos you unsent</li>
     <li>Your place in groups, rounds, matches and chats, and your friends list</li>
     <li>Your reactions, blocks, and the reports you made</li>
   </ul>
 
   <h2>What Stays</h2>
-  <p>Messages and photos you sent stay in their chats without your name, and groups you started stay with the people still in them. To remove a message, touch and hold it in the app and unsend it before you delete your account, or email us and we will remove it. Unsending a photo takes it out of the chat, but the stored file stays until you ask us to delete it, so email us to have a photo erased.</p>
-  <p>If you signed in with Apple or Google, {APP} can stay in your Apple or Google account's list of connected apps. You can remove it there.</p>
+  <p>Groups you started stay with the people still in them. Messages other people sent stay too, including their replies to you. Reports that other people made about you stay, without a link to your account.</p>
+  <p>If you signed in with Apple, the app asks Apple to disconnect {APP} when you delete your account. Apple asks you to confirm first. If that does not go through, or if you ask us by email, you can remove it yourself: on your iPhone, open the Settings app, tap your name, then <strong>Sign in with Apple</strong>, and delete Letter Links. If you signed in with Google, you can remove {APP} in your Google account's list of connected apps.</p>
   <p>Deletion from within the app happens immediately. Requests by email are processed within <strong>30 days</strong>.</p>
 
   <h2>How to Delete Your Account</h2>
